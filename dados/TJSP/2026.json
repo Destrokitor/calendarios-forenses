@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-03T03:46:20Z",
+ "gerado_em": "2026-12-04T05:19:33Z",
  "fontes": [
   {
    "id": "portal",
@@ -468,14 +468,6 @@
     "fonte": "portal"
    }
   ],
-  "ARARAS": [
-   {
-    "data": "2026-08-15",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DO PADROEIRO",
-    "fonte": "portal"
-   }
-  ],
   "ARAÇATUBA": [
    {
     "data": "2026-12-02",
@@ -484,20 +476,7 @@
     "fonte": "portal"
    }
   ],
-  "ARTUR NOGUEIRA": [
-   {
-    "data": "2026-04-10",
-    "tipo": "sem_expediente",
-    "motivo": "ANIVERSÁRIO DA CIDADE",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-09-15",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRA DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
+  "ARTUR NOGUEIRA": [],
   "ARUJÁ": [
    {
     "data": "2026-06-08",
@@ -3891,6 +3870,12 @@
    }
   ],
   "TAQUARITINGA": [
+   {
+    "data": "2026-01-20",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO SEBASTIÃO",
+    "fonte": "portal"
+   },
    {
     "data": "2026-08-16",
     "tipo": "sem_expediente",
