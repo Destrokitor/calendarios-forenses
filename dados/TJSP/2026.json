@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-04T05:19:33Z",
+ "gerado_em": "2026-12-05T13:14:43Z",
  "fontes": [
   {
    "id": "portal",
@@ -468,6 +468,14 @@
     "fonte": "portal"
    }
   ],
+  "ARARAS": [
+   {
+    "data": "2026-08-15",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DO PADROEIRO",
+    "fonte": "portal"
+   }
+  ],
   "ARAÇATUBA": [
    {
     "data": "2026-12-02",
@@ -476,7 +484,20 @@
     "fonte": "portal"
    }
   ],
-  "ARTUR NOGUEIRA": [],
+  "ARTUR NOGUEIRA": [
+   {
+    "data": "2026-04-10",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DA CIDADE",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-09-15",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRA DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
   "ARUJÁ": [
    {
     "data": "2026-06-08",
@@ -1187,20 +1208,6 @@
     "fonte": "portal"
    }
   ],
-  "ELDORADO": [
-   {
-    "data": "2026-03-10",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-09-08",
-    "tipo": "sem_expediente",
-    "motivo": "NOSSA SENHORA DA GUIA",
-    "fonte": "portal"
-   }
-  ],
   "EMBU DAS ARTES": [
    {
     "data": "2026-02-18",
@@ -1405,20 +1412,7 @@
     "fonte": "portal"
    }
   ],
-  "GUARUJÁ": [
-   {
-    "data": "2026-01-15",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DE SANTO AMARO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-06-29",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA (ANTECIPADA CSM 12/12/2025)",
-    "fonte": "portal"
-   }
-  ],
+  "GUARUJÁ": [],
   "GUARULHOS": [],
   "GUARÁ": [
    {
@@ -3594,12 +3588,6 @@
     "data": "2026-07-11",
     "tipo": "sem_expediente",
     "motivo": "SÃO BENTO - PADROEIRO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-08-16",
-    "tipo": "sem_expediente",
-    "motivo": "ANIVERSÁRIO DA CIDADE",
     "fonte": "portal"
    }
   ],
