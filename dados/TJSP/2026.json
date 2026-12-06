@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-05T13:14:43Z",
+ "gerado_em": "2026-12-06T13:12:52Z",
  "fontes": [
   {
    "id": "portal",
@@ -1208,6 +1208,20 @@
     "fonte": "portal"
    }
   ],
+  "ELDORADO": [
+   {
+    "data": "2026-03-10",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-09-08",
+    "tipo": "sem_expediente",
+    "motivo": "NOSSA SENHORA DA GUIA",
+    "fonte": "portal"
+   }
+  ],
   "EMBU DAS ARTES": [
    {
     "data": "2026-02-18",
@@ -1412,7 +1426,20 @@
     "fonte": "portal"
    }
   ],
-  "GUARUJÁ": [],
+  "GUARUJÁ": [
+   {
+    "data": "2026-01-15",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DE SANTO AMARO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-06-29",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA (ANTECIPADA CSM 12/12/2025)",
+    "fonte": "portal"
+   }
+  ],
   "GUARULHOS": [],
   "GUARÁ": [
    {
@@ -1834,20 +1861,7 @@
     "fonte": "portal"
    }
   ],
-  "ITAÍ": [
-   {
-    "data": "2026-06-13",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO(A) - SANTO ANTÔNIO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-08-31",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO ADM",
-    "fonte": "portal"
-   }
-  ],
+  "ITAÍ": [],
   "ITIRAPINA": [
    {
     "data": "2026-03-25",
@@ -2962,20 +2976,7 @@
     "fonte": "portal"
    }
   ],
-  "PIRAPOZINHO": [
-   {
-    "data": "2026-04-09",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-06-24",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO SÃO JOÃO BATISTA",
-    "fonte": "portal"
-   }
-  ],
+  "PIRAPOZINHO": [],
   "PIRASSUNUNGA": [
    {
     "data": "2026-08-06",
@@ -3588,6 +3589,12 @@
     "data": "2026-07-11",
     "tipo": "sem_expediente",
     "motivo": "SÃO BENTO - PADROEIRO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-08-16",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DA CIDADE",
     "fonte": "portal"
    }
   ],
