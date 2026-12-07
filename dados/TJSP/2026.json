@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-06T13:12:52Z",
+ "gerado_em": "2026-12-07T14:57:52Z",
  "fontes": [
   {
    "id": "portal",
@@ -1861,7 +1861,20 @@
     "fonte": "portal"
    }
   ],
-  "ITAÍ": [],
+  "ITAÍ": [
+   {
+    "data": "2026-06-13",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO(A) - SANTO ANTÔNIO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-08-31",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO ADM",
+    "fonte": "portal"
+   }
+  ],
   "ITIRAPINA": [
    {
     "data": "2026-03-25",
@@ -2062,12 +2075,6 @@
   ],
   "LEME": [
    {
-    "data": "2026-06-17",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DO PADROEIRO(A)",
-    "fonte": "portal"
-   },
-   {
     "data": "2026-08-29",
     "tipo": "sem_expediente",
     "motivo": "DIA DA CIDADE",
@@ -2238,32 +2245,12 @@
     "fonte": "portal"
    }
   ],
-  "MATÃO": [
-   {
-    "data": "2026-08-06",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO SENHOR BOM JESUS",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-08-27",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO-ADMINISTRATIVA",
-    "fonte": "portal"
-   }
-  ],
   "MAUÁ": [],
   "MIGUELÓPOLIS": [
    {
     "data": "2026-01-14",
     "tipo": "sem_expediente",
     "motivo": "ANIVERSÁRIO DA CIDADE",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-09-29",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO MIGUEL - PADROEIRO",
     "fonte": "portal"
    }
   ],
@@ -2976,7 +2963,20 @@
     "fonte": "portal"
    }
   ],
-  "PIRAPOZINHO": [],
+  "PIRAPOZINHO": [
+   {
+    "data": "2026-04-09",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-06-24",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO SÃO JOÃO BATISTA",
+    "fonte": "portal"
+   }
+  ],
   "PIRASSUNUNGA": [
    {
     "data": "2026-08-06",
