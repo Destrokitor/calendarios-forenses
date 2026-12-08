@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-07T14:57:52Z",
+ "gerado_em": "2026-12-08T15:30:05Z",
  "fontes": [
   {
    "id": "portal",
@@ -2075,6 +2075,12 @@
   ],
   "LEME": [
    {
+    "data": "2026-06-17",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DO PADROEIRO(A)",
+    "fonte": "portal"
+   },
+   {
     "data": "2026-08-29",
     "tipo": "sem_expediente",
     "motivo": "DIA DA CIDADE",
@@ -2245,12 +2251,32 @@
     "fonte": "portal"
    }
   ],
+  "MATÃO": [
+   {
+    "data": "2026-08-06",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO SENHOR BOM JESUS",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-08-27",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO-ADMINISTRATIVA",
+    "fonte": "portal"
+   }
+  ],
   "MAUÁ": [],
   "MIGUELÓPOLIS": [
    {
     "data": "2026-01-14",
     "tipo": "sem_expediente",
     "motivo": "ANIVERSÁRIO DA CIDADE",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-09-29",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO MIGUEL - PADROEIRO",
     "fonte": "portal"
    }
   ],
@@ -3424,14 +3450,7 @@
     "fonte": "portal"
    }
   ],
-  "SANTA ISABEL": [
-   {
-    "data": "2026-07-04",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DE SANTA ISABEL - PADROEIRA",
-    "fonte": "portal"
-   }
-  ],
+  "SANTA ISABEL": [],
   "SANTA RITA DO PASSA QUATRO": [
    {
     "data": "2026-05-22",
