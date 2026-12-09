@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-08T15:30:05Z",
+ "gerado_em": "2026-12-09T17:58:45Z",
  "fontes": [
   {
    "id": "portal",
@@ -1096,14 +1096,7 @@
     "fonte": "portal"
    }
   ],
-  "COSMÓPOLIS": [
-   {
-    "data": "2026-11-30",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DO MUNICÍPIO",
-    "fonte": "portal"
-   }
-  ],
+  "COSMÓPOLIS": [],
   "COTIA": [
    {
     "data": "2026-09-08",
@@ -1167,20 +1160,6 @@
     "data": "2026-10-26",
     "tipo": "sem_expediente",
     "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
-    "fonte": "portal"
-   }
-  ],
-  "DESCALVADO": [
-   {
-    "data": "2026-01-20",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO SEBASTIÃO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-09-08",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRA",
     "fonte": "portal"
    }
   ],
@@ -1316,14 +1295,7 @@
     "fonte": "portal"
    }
   ],
-  "FRANCA": [
-   {
-    "data": "2026-11-28",
-    "tipo": "sem_expediente",
-    "motivo": "ANIVERSÁRIO DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
+  "FRANCA": [],
   "FRANCISCO MORATO": [
    {
     "data": "2026-03-21",
@@ -3450,7 +3422,14 @@
     "fonte": "portal"
    }
   ],
-  "SANTA ISABEL": [],
+  "SANTA ISABEL": [
+   {
+    "data": "2026-07-04",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DE SANTA ISABEL - PADROEIRA",
+    "fonte": "portal"
+   }
+  ],
   "SANTA RITA DO PASSA QUATRO": [
    {
     "data": "2026-05-22",
