@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-09T17:58:45Z",
+ "gerado_em": "2026-12-11T20:47:05Z",
  "fontes": [
   {
    "id": "portal",
@@ -1096,7 +1096,14 @@
     "fonte": "portal"
    }
   ],
-  "COSMÓPOLIS": [],
+  "COSMÓPOLIS": [
+   {
+    "data": "2026-11-30",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DO MUNICÍPIO",
+    "fonte": "portal"
+   }
+  ],
   "COTIA": [
    {
     "data": "2026-09-08",
@@ -1160,6 +1167,20 @@
     "data": "2026-10-26",
     "tipo": "sem_expediente",
     "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
+    "fonte": "portal"
+   }
+  ],
+  "DESCALVADO": [
+   {
+    "data": "2026-01-20",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO SEBASTIÃO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-09-08",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRA",
     "fonte": "portal"
    }
   ],
@@ -1295,7 +1316,14 @@
     "fonte": "portal"
    }
   ],
-  "FRANCA": [],
+  "FRANCA": [
+   {
+    "data": "2026-11-28",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
   "FRANCISCO MORATO": [
    {
     "data": "2026-03-21",
@@ -2975,14 +3003,7 @@
     "fonte": "portal"
    }
   ],
-  "PIRASSUNUNGA": [
-   {
-    "data": "2026-08-06",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO E FUNDAÇÃO DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
+  "PIRASSUNUNGA": [],
   "PIRATININGA": [
    {
     "data": "2026-05-18",
@@ -3386,20 +3407,7 @@
     "fonte": "portal"
    }
   ],
-  "SANTA CRUZ DAS PALMEIRAS": [
-   {
-    "data": "2026-05-03",
-    "tipo": "sem_expediente",
-    "motivo": "FUNDAÇÃO DO MUNICÍPIO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-09-14",
-    "tipo": "sem_expediente",
-    "motivo": "EXALTAÇÃO DA SANTA CRUZ",
-    "fonte": "portal"
-   }
-  ],
+  "SANTA CRUZ DAS PALMEIRAS": [],
   "SANTA CRUZ DO RIO PARDO": [
    {
     "data": "2026-01-20",
