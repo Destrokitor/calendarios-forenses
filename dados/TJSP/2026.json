@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-11T20:47:05Z",
+ "gerado_em": "2026-12-12T19:35:32Z",
  "fontes": [
   {
    "id": "portal",
@@ -930,14 +930,6 @@
    }
   ],
   "CAPÃO BONITO": [],
-  "CARAGUATATUBA": [
-   {
-    "data": "2026-06-13",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DO PADROEIRO",
-    "fonte": "portal"
-   }
-  ],
   "CARAPICUÍBA": [
    {
     "data": "2026-03-26",
@@ -3003,7 +2995,14 @@
     "fonte": "portal"
    }
   ],
-  "PIRASSUNUNGA": [],
+  "PIRASSUNUNGA": [
+   {
+    "data": "2026-08-06",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO E FUNDAÇÃO DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
   "PIRATININGA": [
    {
     "data": "2026-05-18",
@@ -3407,7 +3406,20 @@
     "fonte": "portal"
    }
   ],
-  "SANTA CRUZ DAS PALMEIRAS": [],
+  "SANTA CRUZ DAS PALMEIRAS": [
+   {
+    "data": "2026-05-03",
+    "tipo": "sem_expediente",
+    "motivo": "FUNDAÇÃO DO MUNICÍPIO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-09-14",
+    "tipo": "sem_expediente",
+    "motivo": "EXALTAÇÃO DA SANTA CRUZ",
+    "fonte": "portal"
+   }
+  ],
   "SANTA CRUZ DO RIO PARDO": [
    {
     "data": "2026-01-20",
