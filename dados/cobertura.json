@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-12T19:12:49Z",
+ "gerado_em": "2026-12-13T18:46:17Z",
  "tribunais": {
   "STF": {
    "nome": "Supremo Tribunal Federal",
    "justica": "superior",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:12:49Z",
+     "ultima_tentativa": "2026-12-13T18:46:17Z",
      "ultima_ok": "2026-12-06T12:50:33Z",
      "erro": "ErroDeFonte: não consegui baixar http://www.stf.jus.br/arquivo/cms/processoCalendarioStf/anexo/CalendarioSTFOficial2026.pdf: HTTP Error 403: Forbidden",
      "nao_publicado": false,
@@ -14,7 +14,7 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:12:50Z",
+     "ultima_tentativa": "2026-12-13T18:46:17Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -27,15 +27,15 @@
    "justica": "superior",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:12:50Z",
+     "ultima_tentativa": "2026-12-13T18:46:17Z",
      "erro": null,
-     "ultima_ok": "2026-12-12T19:12:51Z",
+     "ultima_ok": "2026-12-13T18:46:18Z",
      "nao_publicado": false,
      "dias_gerais": 40,
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:12:51Z",
+     "ultima_tentativa": "2026-12-13T18:46:18Z",
      "erro": null,
      "nao_publicado": true
     }
@@ -64,15 +64,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:12:53Z",
-     "ultima_ok": "2026-12-12T19:12:59Z",
+     "ultima_tentativa": "2026-12-13T18:46:20Z",
+     "ultima_ok": "2026-12-13T18:46:26Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 20,
      "locais": 22
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:12:59Z",
+     "ultima_tentativa": "2026-12-13T18:46:26Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -85,15 +85,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:12:59Z",
+     "ultima_tentativa": "2026-12-13T18:46:26Z",
      "erro": null,
-     "ultima_ok": "2026-12-12T19:13:03Z",
+     "ultima_ok": "2026-12-13T18:46:29Z",
      "nao_publicado": false,
      "dias_gerais": 9,
      "locais": 0
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:03Z",
+     "ultima_tentativa": "2026-12-13T18:46:29Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -122,15 +122,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:03Z",
-     "ultima_ok": "2026-12-12T19:13:05Z",
+     "ultima_tentativa": "2026-12-13T18:46:29Z",
+     "ultima_ok": "2026-12-13T18:46:32Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 48,
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:05Z",
+     "ultima_tentativa": "2026-12-13T18:46:32Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -143,15 +143,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:05Z",
-     "ultima_ok": "2026-12-12T19:13:08Z",
+     "ultima_tentativa": "2026-12-13T18:46:32Z",
+     "ultima_ok": "2026-12-13T18:46:35Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 34,
      "locais": 0
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:08Z",
+     "ultima_tentativa": "2026-12-13T18:46:35Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -164,15 +164,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:08Z",
-     "ultima_ok": "2026-12-12T19:13:11Z",
+     "ultima_tentativa": "2026-12-13T18:46:35Z",
+     "ultima_ok": "2026-12-13T18:46:37Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 43,
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:11Z",
+     "ultima_tentativa": "2026-12-13T18:46:37Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -193,15 +193,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:13Z",
-     "ultima_ok": "2026-12-12T19:13:13Z",
+     "ultima_tentativa": "2026-12-13T18:46:39Z",
+     "ultima_ok": "2026-12-13T18:46:39Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 32,
      "locais": 4
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:13Z",
+     "ultima_tentativa": "2026-12-13T18:46:39Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -214,15 +214,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:13Z",
-     "ultima_ok": "2026-12-12T19:13:16Z",
+     "ultima_tentativa": "2026-12-13T18:46:39Z",
+     "ultima_ok": "2026-12-13T18:46:42Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 17,
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:16Z",
+     "ultima_tentativa": "2026-12-13T18:46:42Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -235,7 +235,7 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:16Z",
+     "ultima_tentativa": "2026-12-13T18:46:42Z",
      "ultima_ok": "2026-12-04T04:57:12Z",
      "erro": "ValueError: data âncora ausente: 2026-10-30 (Dia do Servidor (Portaria 1254/2026))",
      "nao_publicado": false,
@@ -243,7 +243,7 @@
      "locais": 79
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:26Z",
+     "ultima_tentativa": "2026-12-13T18:46:52Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -264,7 +264,7 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:26Z",
+     "ultima_tentativa": "2026-12-13T18:46:52Z",
      "ultima_ok": "2026-11-12T12:07:05Z",
      "erro": "ErroDeFonte: robots.txt de https://www8.tjmg.jus.br indisponível (HTTP Error 503: Service Temporarily Unavailable): por precaução não acesso",
      "nao_publicado": false,
@@ -272,7 +272,7 @@
      "locais": 298
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:33Z",
+     "ultima_tentativa": "2026-12-13T18:46:58Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -301,15 +301,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:33Z",
-     "ultima_ok": "2026-12-12T19:13:56Z",
+     "ultima_tentativa": "2026-12-13T18:46:58Z",
+     "ultima_ok": "2026-12-13T18:47:01Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 20,
      "locais": 162
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:56Z",
+     "ultima_tentativa": "2026-12-13T18:47:01Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -322,15 +322,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:56Z",
-     "ultima_ok": "2026-12-12T19:13:58Z",
+     "ultima_tentativa": "2026-12-13T18:47:01Z",
+     "ultima_ok": "2026-12-13T18:47:02Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 44,
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:13:58Z",
+     "ultima_tentativa": "2026-12-13T18:47:02Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -383,15 +383,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:13:58Z",
-     "ultima_ok": "2026-12-12T19:14:03Z",
+     "ultima_tentativa": "2026-12-13T18:47:02Z",
+     "ultima_ok": "2026-12-13T18:47:29Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 44,
      "locais": 9
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:14:03Z",
+     "ultima_tentativa": "2026-12-13T18:47:29Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -404,15 +404,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:14:03Z",
-     "ultima_ok": "2026-12-12T19:14:08Z",
+     "ultima_tentativa": "2026-12-13T18:47:29Z",
+     "ultima_ok": "2026-12-13T18:47:33Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 16,
      "locais": 110
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:14:08Z",
+     "ultima_tentativa": "2026-12-13T18:47:33Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -425,15 +425,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:14:08Z",
-     "ultima_ok": "2026-12-12T19:35:32Z",
+     "ultima_tentativa": "2026-12-13T18:47:33Z",
+     "ultima_ok": "2026-12-13T19:08:54Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 51,
-     "locais": 319
+     "locais": 318
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:35:32Z",
+     "ultima_tentativa": "2026-12-13T19:08:54Z",
      "erro": "ValueError: data âncora ausente: 2026-02-16 (Carnaval); data âncora ausente: 2026-02-17 (Carnaval); data âncora ausente: 2026-04-02 (Endoenças); data âncora ausente: 2026-04-03 (Sexta-feira da Paixão); data âncora ausente: 2026-05-01 (Dia do Trabalho) (+2)"
     }
    },
@@ -445,15 +445,15 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:56:55Z",
-     "ultima_ok": "2026-12-12T19:56:58Z",
+     "ultima_tentativa": "2026-12-13T19:30:15Z",
+     "ultima_ok": "2026-12-13T19:30:18Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 28,
      "locais": 51
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:56:58Z",
+     "ultima_tentativa": "2026-12-13T19:30:18Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -466,7 +466,7 @@
    "justica": "estadual",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:56:58Z",
+     "ultima_tentativa": "2026-12-13T19:30:18Z",
      "erro": "ErroDeFonte: robots.txt de https://diario.tjto.jus.br indisponível (<urlopen error [Errno 111] Connection refused>): por precaução não acesso",
      "ultima_ok": "2026-12-01T22:54:36Z",
      "nao_publicado": false,
@@ -474,7 +474,7 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:57:03Z",
+     "ultima_tentativa": "2026-12-13T19:30:23Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -561,11 +561,11 @@
    "justica": "trabalho",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:57:03Z",
+     "ultima_tentativa": "2026-12-13T19:30:23Z",
      "erro": "ErroDeFonte: evento não reconhecido na agenda do TRT2: 'Unidade Administrativa III'"
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:57:07Z",
+     "ultima_tentativa": "2026-12-13T19:30:28Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -578,11 +578,11 @@
    "justica": "trabalho",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:57:10Z",
+     "ultima_tentativa": "2026-12-13T19:30:31Z",
      "erro": "ErroDeFonte: robots.txt não permite baixar https://portal.trt3.jus.br/internet/institucional/calendario/calendario-2026"
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:57:11Z",
+     "ultima_tentativa": "2026-12-13T19:30:31Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -635,7 +635,7 @@
    "justica": "trabalho",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:57:11Z",
+     "ultima_tentativa": "2026-12-13T19:30:31Z",
      "ultima_ok": "2026-12-07T15:19:26Z",
      "erro": "ErroDeFonte: não consegui baixar https://www.trt9.jus.br/institucional/calendario.xhtml: HTTP Error 403: Forbidden",
      "nao_publicado": false,
@@ -643,7 +643,7 @@
      "locais": 73
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:57:11Z",
+     "ultima_tentativa": "2026-12-13T19:30:31Z",
      "nao_publicado": true,
      "erro": "ErroDeFonte: não consegui baixar https://www.trt9.jus.br/institucional/calendario.xhtml: HTTP Error 403: Forbidden"
     }
@@ -664,15 +664,15 @@
    "justica": "trabalho",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:57:13Z",
-     "ultima_ok": "2026-12-12T19:57:19Z",
+     "ultima_tentativa": "2026-12-13T19:30:33Z",
+     "ultima_ok": "2026-12-13T19:30:37Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 17,
      "locais": 0
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:57:19Z",
+     "ultima_tentativa": "2026-12-13T19:30:37Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -685,15 +685,15 @@
    "justica": "trabalho",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:57:21Z",
-     "ultima_ok": "2026-12-12T19:57:23Z",
+     "ultima_tentativa": "2026-12-13T19:30:39Z",
+     "ultima_ok": "2026-12-13T19:30:42Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 42,
      "locais": 31
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:57:23Z",
+     "ultima_tentativa": "2026-12-13T19:30:42Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -748,15 +748,15 @@
    "justica": "trabalho",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:57:25Z",
-     "ultima_ok": "2026-12-12T19:57:27Z",
+     "ultima_tentativa": "2026-12-13T19:30:44Z",
+     "ultima_ok": "2026-12-13T19:30:46Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 39,
      "locais": 0
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:57:27Z",
+     "ultima_tentativa": "2026-12-13T19:30:46Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -801,15 +801,15 @@
    "justica": "trabalho",
    "anos": {
     "2026": {
-     "ultima_tentativa": "2026-12-12T19:57:27Z",
-     "ultima_ok": "2026-12-12T19:57:31Z",
+     "ultima_tentativa": "2026-12-13T19:30:46Z",
+     "ultima_ok": "2026-12-13T19:30:48Z",
      "erro": null,
      "nao_publicado": false,
      "dias_gerais": 47,
      "locais": 22
     },
     "2027": {
-     "ultima_tentativa": "2026-12-12T19:57:31Z",
+     "ultima_tentativa": "2026-12-13T19:30:48Z",
      "nao_publicado": true,
      "erro": null
     }

@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-12T19:35:32Z",
+ "gerado_em": "2026-12-13T19:08:54Z",
  "fontes": [
   {
    "id": "portal",
@@ -839,32 +839,6 @@
     "fonte": "portal"
    }
   ],
-  "CAJURU": [
-   {
-    "data": "2026-01-20",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO SEBASTIÃO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-05-13",
-    "tipo": "sem_expediente",
-    "motivo": "NOSSA SENHORA DE FÁTIMA",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-07-11",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO BENTO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-08-18",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
-    "fonte": "portal"
-   }
-  ],
   "CAMPINAS": [
    {
     "data": "2026-08-12",
@@ -930,6 +904,14 @@
    }
   ],
   "CAPÃO BONITO": [],
+  "CARAGUATATUBA": [
+   {
+    "data": "2026-06-13",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DO PADROEIRO",
+    "fonte": "portal"
+   }
+  ],
   "CARAPICUÍBA": [
    {
     "data": "2026-03-26",
@@ -953,12 +935,6 @@
    }
   ],
   "CASA BRANCA": [
-   {
-    "data": "2026-09-15",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRA DA CIDADE",
-    "fonte": "portal"
-   },
    {
     "data": "2026-10-25",
     "tipo": "sem_expediente",
@@ -1008,14 +984,6 @@
     "fonte": "portal"
    }
   ],
-  "CERQUILHO": [
-   {
-    "data": "2026-03-19",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO SÃO JOSÉ",
-    "fonte": "portal"
-   }
-  ],
   "CESÁRIO LANGE": [
    {
     "data": "2026-05-03",
@@ -1046,20 +1014,7 @@
     "fonte": "portal"
    }
   ],
-  "CONCHAL": [
-   {
-    "data": "2026-04-09",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DO MUNICÍPIO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-06-26",
-    "tipo": "sem_expediente",
-    "motivo": "SAGRADO CORAÇÃO DE JESUS - 4ª SEXTA - FEIRA DO JUNHO",
-    "fonte": "portal"
-   }
-  ],
+  "CONCHAL": [],
   "CONCHAS": [
    {
     "data": "2026-06-13",
