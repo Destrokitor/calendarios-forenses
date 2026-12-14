@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-13T19:08:54Z",
+ "gerado_em": "2026-12-14T20:56:43Z",
  "fontes": [
   {
    "id": "portal",
@@ -775,20 +775,6 @@
     "fonte": "portal"
    }
   ],
-  "CACHOEIRA PAULISTA": [
-   {
-    "data": "2026-03-09",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-06-13",
-    "tipo": "sem_expediente",
-    "motivo": "SANTO ANTÔNIO",
-    "fonte": "portal"
-   }
-  ],
   "CACONDE": [
    {
     "data": "2026-04-27",
@@ -836,6 +822,32 @@
     "data": "2026-02-18",
     "tipo": "sem_expediente",
     "motivo": "DIA DO MUNICÍPIO",
+    "fonte": "portal"
+   }
+  ],
+  "CAJURU": [
+   {
+    "data": "2026-01-20",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO SEBASTIÃO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-05-13",
+    "tipo": "sem_expediente",
+    "motivo": "NOSSA SENHORA DE FÁTIMA",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-07-11",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO BENTO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-08-18",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
     "fonte": "portal"
    }
   ],
@@ -936,6 +948,12 @@
   ],
   "CASA BRANCA": [
    {
+    "data": "2026-09-15",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRA DA CIDADE",
+    "fonte": "portal"
+   },
+   {
     "data": "2026-10-25",
     "tipo": "sem_expediente",
     "motivo": "ANIVERSÁRIO DA CIDADE",
@@ -984,6 +1002,14 @@
     "fonte": "portal"
    }
   ],
+  "CERQUILHO": [
+   {
+    "data": "2026-03-19",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO SÃO JOSÉ",
+    "fonte": "portal"
+   }
+  ],
   "CESÁRIO LANGE": [
    {
     "data": "2026-05-03",
@@ -1014,7 +1040,20 @@
     "fonte": "portal"
    }
   ],
-  "CONCHAL": [],
+  "CONCHAL": [
+   {
+    "data": "2026-04-09",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DO MUNICÍPIO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-06-26",
+    "tipo": "sem_expediente",
+    "motivo": "SAGRADO CORAÇÃO DE JESUS - 4ª SEXTA - FEIRA DO JUNHO",
+    "fonte": "portal"
+   }
+  ],
   "CONCHAS": [
    {
     "data": "2026-06-13",
@@ -1920,26 +1959,7 @@
    }
   ],
   "JANDIRA": [],
-  "JARDINÓPOLIS": [
-   {
-    "data": "2026-06-29",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO SÃO PEDRO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-07-27",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO PANTALEÃO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-08-06",
-    "tipo": "sem_expediente",
-    "motivo": "SR. BOM JESUS DA LAPA",
-    "fonte": "portal"
-   }
-  ],
+  "JARDINÓPOLIS": [],
   "JARINU": [
    {
     "data": "2026-04-17",
