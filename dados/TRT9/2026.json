@@ -1,7 +1,7 @@
 {
  "tribunal": "TRT9",
  "ano": 2026,
- "gerado_em": "2026-11-27T14:15:25Z",
+ "gerado_em": "2026-12-16T00:51:43Z",
  "fontes": [
   {
    "id": "calendario",
@@ -296,6 +296,12 @@
    "data": "2026-11-20",
    "tipo": "sem_expediente",
    "motivo": "Dia Nacional de Zumbi e da Consciência Negra",
+   "fonte": "calendario"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "suspensao_prazo",
+   "motivo": "Suspensão dos prazos processuais no dia 08/12/2026 (impossib. de emissão GRU / indisponib SIGEO-JT)",
    "fonte": "calendario"
   },
   {

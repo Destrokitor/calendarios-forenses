@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-14T20:56:43Z",
+ "gerado_em": "2026-12-16T00:30:07Z",
  "fontes": [
   {
    "id": "portal",
@@ -772,6 +772,20 @@
     "data": "2026-09-15",
     "tipo": "sem_expediente",
     "motivo": "NSA SRA DA PIEDADE - PADROEIRA",
+    "fonte": "portal"
+   }
+  ],
+  "CACHOEIRA PAULISTA": [
+   {
+    "data": "2026-03-09",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-06-13",
+    "tipo": "sem_expediente",
+    "motivo": "SANTO ANTÔNIO",
     "fonte": "portal"
    }
   ],
@@ -1959,7 +1973,26 @@
    }
   ],
   "JANDIRA": [],
-  "JARDINÓPOLIS": [],
+  "JARDINÓPOLIS": [
+   {
+    "data": "2026-06-29",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO SÃO PEDRO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-07-27",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO PANTALEÃO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-08-06",
+    "tipo": "sem_expediente",
+    "motivo": "SR. BOM JESUS DA LAPA",
+    "fonte": "portal"
+   }
+  ],
   "JARINU": [
    {
     "data": "2026-04-17",
@@ -4103,7 +4136,6 @@
     "fonte": "portal"
    }
   ],
-  "VOTORANTIM": [],
   "VOTUPORANGA": [
    {
     "data": "2026-08-08",
