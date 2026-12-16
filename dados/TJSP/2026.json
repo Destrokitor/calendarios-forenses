@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-16T00:30:07Z",
+ "gerado_em": "2026-12-16T15:22:56Z",
  "fontes": [
   {
    "id": "portal",
@@ -2683,22 +2683,7 @@
     "fonte": "portal"
    }
   ],
-  "PANORAMA": [
-   {
-    "data": "2026-03-19",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO(A) - SÃO JOSÉ",
-    "fonte": "portal"
-   }
-  ],
-  "PARAGUAÇU PAULISTA": [
-   {
-    "data": "2026-03-12",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
+  "PARAGUAÇU PAULISTA": [],
   "PARAIBUNA": [
    {
     "data": "2026-06-13",
@@ -4136,6 +4121,7 @@
     "fonte": "portal"
    }
   ],
+  "VOTORANTIM": [],
   "VOTUPORANGA": [
    {
     "data": "2026-08-08",
