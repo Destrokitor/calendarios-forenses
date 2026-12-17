@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-16T15:22:56Z",
+ "gerado_em": "2026-12-17T11:06:42Z",
  "fontes": [
   {
    "id": "portal",
@@ -2683,7 +2683,22 @@
     "fonte": "portal"
    }
   ],
-  "PARAGUAÇU PAULISTA": [],
+  "PANORAMA": [
+   {
+    "data": "2026-03-19",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO(A) - SÃO JOSÉ",
+    "fonte": "portal"
+   }
+  ],
+  "PARAGUAÇU PAULISTA": [
+   {
+    "data": "2026-03-12",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
   "PARAIBUNA": [
    {
     "data": "2026-06-13",
@@ -3391,14 +3406,6 @@
     "fonte": "portal"
    }
   ],
-  "SANTA BÁRBARA D'OESTE": [
-   {
-    "data": "2026-12-04",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DE SANTA BÁRBARA",
-    "fonte": "portal"
-   }
-  ],
   "SANTA CRUZ DAS PALMEIRAS": [
    {
     "data": "2026-05-03",
@@ -3440,14 +3447,6 @@
     "data": "2026-07-04",
     "tipo": "sem_expediente",
     "motivo": "DIA DE SANTA ISABEL - PADROEIRA",
-    "fonte": "portal"
-   }
-  ],
-  "SANTA RITA DO PASSA QUATRO": [
-   {
-    "data": "2026-05-22",
-    "tipo": "sem_expediente",
-    "motivo": "LEI MUNICIPAL Nº 747/1967",
     "fonte": "portal"
    }
   ],
@@ -3658,12 +3657,6 @@
     "data": "2026-03-19",
     "tipo": "sem_expediente",
     "motivo": "ANIVERSÁRIO DA CIDADE",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-08-15",
-    "tipo": "sem_expediente",
-    "motivo": "TÉRMINO DA SEMANA EUCLIDIANA",
     "fonte": "portal"
    }
   ],
