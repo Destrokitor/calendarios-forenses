@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-19T10:12:06Z",
+ "gerado_em": "2026-12-20T10:15:05Z",
  "fontes": [
   {
    "id": "portal",
@@ -3996,7 +3996,14 @@
     "fonte": "portal"
    }
   ],
-  "TUPÃ": [],
+  "TUPÃ": [
+   {
+    "data": "2026-06-29",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO PEDRO - PADROEIRO",
+    "fonte": "portal"
+   }
+  ],
   "UBATUBA": [
    {
     "data": "2026-06-29",
