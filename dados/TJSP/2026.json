@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-20T10:15:05Z",
+ "gerado_em": "2026-12-21T11:49:56Z",
  "fontes": [
   {
    "id": "portal",
@@ -3480,20 +3480,6 @@
     "fonte": "portal"
    }
   ],
-  "SANTANA DE PARNAÍBA": [
-   {
-    "data": "2026-07-26",
-    "tipo": "sem_expediente",
-    "motivo": "SANTANA",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-11-14",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO JOSAFÁ",
-    "fonte": "portal"
-   }
-  ],
   "SANTO ANASTÁCIO": [
    {
     "data": "2026-01-22",
@@ -3508,14 +3494,7 @@
     "fonte": "portal"
    }
   ],
-  "SANTO ANDRÉ": [
-   {
-    "data": "2026-04-08",
-    "tipo": "sem_expediente",
-    "motivo": "FUNDAÇÃO DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
+  "SANTO ANDRÉ": [],
   "SANTOS": [
    {
     "data": "2026-01-26",
@@ -4137,14 +4116,7 @@
    }
   ],
   "VOTORANTIM": [],
-  "VOTUPORANGA": [
-   {
-    "data": "2026-08-08",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO CIRÍACO E FUNDAÇÃO DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
+  "VOTUPORANGA": [],
   "VÁRZEA PAULISTA": [
    {
     "data": "2026-03-21",
