@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-21T11:49:56Z",
+ "gerado_em": "2026-12-22T11:19:45Z",
  "fontes": [
   {
    "id": "portal",
@@ -373,14 +373,7 @@
     "fonte": "portal"
    }
   ],
-  "AMERICANA": [
-   {
-    "data": "2026-06-13",
-    "tipo": "sem_expediente",
-    "motivo": "SANTO ANTÔNIO",
-    "fonte": "portal"
-   }
-  ],
+  "AMERICANA": [],
   "AMPARO": [
    {
     "data": "2026-04-08",
@@ -3480,6 +3473,20 @@
     "fonte": "portal"
    }
   ],
+  "SANTANA DE PARNAÍBA": [
+   {
+    "data": "2026-07-26",
+    "tipo": "sem_expediente",
+    "motivo": "SANTANA",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-11-14",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO JOSAFÁ",
+    "fonte": "portal"
+   }
+  ],
   "SANTO ANASTÁCIO": [
    {
     "data": "2026-01-22",
@@ -3494,7 +3501,14 @@
     "fonte": "portal"
    }
   ],
-  "SANTO ANDRÉ": [],
+  "SANTO ANDRÉ": [
+   {
+    "data": "2026-04-08",
+    "tipo": "sem_expediente",
+    "motivo": "FUNDAÇÃO DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
   "SANTOS": [
    {
     "data": "2026-01-26",
@@ -3606,14 +3620,6 @@
   "SÃO BERNARDO DO CAMPO": [
    {
     "data": "2026-08-20",
-    "tipo": "sem_expediente",
-    "motivo": "ANIVERSÁRIO DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
-  "SÃO CAETANO DO SUL": [
-   {
-    "data": "2026-07-28",
     "tipo": "sem_expediente",
     "motivo": "ANIVERSÁRIO DA CIDADE",
     "fonte": "portal"
@@ -4116,7 +4122,14 @@
    }
   ],
   "VOTORANTIM": [],
-  "VOTUPORANGA": [],
+  "VOTUPORANGA": [
+   {
+    "data": "2026-08-08",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO CIRÍACO E FUNDAÇÃO DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
   "VÁRZEA PAULISTA": [
    {
     "data": "2026-03-21",
