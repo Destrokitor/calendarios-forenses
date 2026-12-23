@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-22T11:19:45Z",
+ "gerado_em": "2026-12-23T11:29:36Z",
  "fontes": [
   {
    "id": "portal",
@@ -373,7 +373,14 @@
     "fonte": "portal"
    }
   ],
-  "AMERICANA": [],
+  "AMERICANA": [
+   {
+    "data": "2026-06-13",
+    "tipo": "sem_expediente",
+    "motivo": "SANTO ANTÔNIO",
+    "fonte": "portal"
+   }
+  ],
   "AMPARO": [
    {
     "data": "2026-04-08",
@@ -3625,6 +3632,14 @@
     "fonte": "portal"
    }
   ],
+  "SÃO CAETANO DO SUL": [
+   {
+    "data": "2026-07-28",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
   "SÃO CARLOS": [
    {
     "data": "2026-08-15",
@@ -3839,20 +3854,7 @@
     "fonte": "portal"
    }
   ],
-  "TABOÃO DA SERRA": [
-   {
-    "data": "2026-02-19",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO-ADMINISTRATIVA",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-10-01",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DO AMOR MISERICORDIOSO DE DEUS",
-    "fonte": "portal"
-   }
-  ],
+  "TABOÃO DA SERRA": [],
   "TAMBAÚ": [
    {
     "data": "2026-06-16",
