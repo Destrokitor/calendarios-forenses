@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-23T11:29:36Z",
+ "gerado_em": "2026-12-24T11:30:25Z",
  "fontes": [
   {
    "id": "portal",
@@ -2265,7 +2265,6 @@
     "fonte": "portal"
    }
   ],
-  "MAUÁ": [],
   "MIGUELÓPOLIS": [
    {
     "data": "2026-01-14",
@@ -3782,14 +3781,7 @@
     "fonte": "portal"
    }
   ],
-  "SÃO ROQUE": [
-   {
-    "data": "2026-08-16",
-    "tipo": "sem_expediente",
-    "motivo": "LEI MUNICIPAL Nº 688/1967",
-    "fonte": "portal"
-   }
-  ],
+  "SÃO ROQUE": [],
   "SÃO SEBASTIÃO": [
    {
     "data": "2026-01-20",
@@ -3854,7 +3846,20 @@
     "fonte": "portal"
    }
   ],
-  "TABOÃO DA SERRA": [],
+  "TABOÃO DA SERRA": [
+   {
+    "data": "2026-02-19",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO-ADMINISTRATIVA",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-10-01",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DO AMOR MISERICORDIOSO DE DEUS",
+    "fonte": "portal"
+   }
+  ],
   "TAMBAÚ": [
    {
     "data": "2026-06-16",
