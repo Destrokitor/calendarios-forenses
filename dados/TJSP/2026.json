@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-25T11:43:54Z",
+ "gerado_em": "2026-12-26T11:13:17Z",
  "fontes": [
   {
    "id": "portal",
@@ -1002,20 +1002,6 @@
     "fonte": "portal"
    }
   ],
-  "CERQUEIRA CÉSAR": [
-   {
-    "data": "2026-10-01",
-    "tipo": "sem_expediente",
-    "motivo": "STA TEREZINHA - PADROEIRA",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-10-10",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DO MUNICÍPIO E EMANCIPAÇÃO POLÍTICO ADM",
-    "fonte": "portal"
-   }
-  ],
   "CERQUILHO": [
    {
     "data": "2026-03-19",
@@ -1474,6 +1460,12 @@
     "data": "2026-03-19",
     "tipo": "sem_expediente",
     "motivo": "PADROEIRO(A) - SÃO JOSÉ",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-04-14",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DA CIDADE",
     "fonte": "portal"
    }
   ],
@@ -2211,26 +2203,6 @@
     "fonte": "portal"
    }
   ],
-  "MARTINÓPOLIS": [
-   {
-    "data": "2026-06-13",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO-ADMINISTRATIVA E DIA DE SANTO ANTONIO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-06-29",
-    "tipo": "sem_expediente",
-    "motivo": "LOUVOR A SÃO PEDRO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-12-02",
-    "tipo": "sem_expediente",
-    "motivo": "SANTA BIBIANA",
-    "fonte": "portal"
-   }
-  ],
   "MARÍLIA": [
    {
     "data": "2026-04-04",
@@ -2297,12 +2269,6 @@
    }
   ],
   "MIRANTE DO PARANAPANEMA": [
-   {
-    "data": "2026-10-01",
-    "tipo": "sem_expediente",
-    "motivo": "SANTA TERESINHA",
-    "fonte": "portal"
-   },
    {
     "data": "2026-11-29",
     "tipo": "sem_expediente",
@@ -3222,6 +3188,20 @@
     "fonte": "portal"
    }
   ],
+  "REGISTRO": [
+   {
+    "data": "2026-11-30",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DE CRIAÇÃO DO MUNICÍPIO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-12-03",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO(A) - SÃO FRANCISCO XAVIER",
+    "fonte": "portal"
+   }
+  ],
   "RIBEIRÃO BONITO": [
    {
     "data": "2026-03-05",
@@ -3497,6 +3477,12 @@
    }
   ],
   "SANTOS": [
+   {
+    "data": "2026-01-26",
+    "tipo": "sem_expediente",
+    "motivo": "FUNDAÇÃO DA CIDADE",
+    "fonte": "portal"
+   },
    {
     "data": "2026-09-08",
     "tipo": "sem_expediente",
