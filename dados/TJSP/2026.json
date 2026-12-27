@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-26T11:13:17Z",
+ "gerado_em": "2026-12-27T11:17:58Z",
  "fontes": [
   {
    "id": "portal",
@@ -1002,6 +1002,20 @@
     "fonte": "portal"
    }
   ],
+  "CERQUEIRA CÉSAR": [
+   {
+    "data": "2026-10-01",
+    "tipo": "sem_expediente",
+    "motivo": "STA TEREZINHA - PADROEIRA",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-10-10",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DO MUNICÍPIO E EMANCIPAÇÃO POLÍTICO ADM",
+    "fonte": "portal"
+   }
+  ],
   "CERQUILHO": [
    {
     "data": "2026-03-19",
@@ -1919,14 +1933,6 @@
     "fonte": "portal"
    }
   ],
-  "JABOTICABAL": [
-   {
-    "data": "2026-07-16",
-    "tipo": "sem_expediente",
-    "motivo": "NOSSA SENHORA DO CARMO - PADROEIRA",
-    "fonte": "portal"
-   }
-  ],
   "JACAREÍ": [],
   "JACUPIRANGA": [
    {
@@ -1959,40 +1965,7 @@
    }
   ],
   "JANDIRA": [],
-  "JARDINÓPOLIS": [
-   {
-    "data": "2026-06-29",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO SÃO PEDRO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-07-27",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO PANTALEÃO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-08-06",
-    "tipo": "sem_expediente",
-    "motivo": "SR. BOM JESUS DA LAPA",
-    "fonte": "portal"
-   }
-  ],
-  "JARINU": [
-   {
-    "data": "2026-04-17",
-    "tipo": "sem_expediente",
-    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-07-16",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRA DO MUNICÍPIO",
-    "fonte": "portal"
-   }
-  ],
+  "JARDINÓPOLIS": [],
   "JAÚ": [
    {
     "data": "2026-08-15",
@@ -2012,14 +1985,6 @@
     "data": "2026-09-15",
     "tipo": "sem_expediente",
     "motivo": "DIA DA FRATERNIDADE (LEI 3384/2008 E LEI 3385/2008)",
-    "fonte": "portal"
-   }
-  ],
-  "JUNDIAÍ": [
-   {
-    "data": "2026-08-15",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DO PADROEIRO",
     "fonte": "portal"
    }
   ],
@@ -2050,12 +2015,6 @@
     "data": "2026-06-24",
     "tipo": "sem_expediente",
     "motivo": "PADROEIRO DA CIDADE",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-10-10",
-    "tipo": "sem_expediente",
-    "motivo": "ANIVERSÁRIO DA CIDADE",
     "fonte": "portal"
    }
   ],
@@ -2203,6 +2162,26 @@
     "fonte": "portal"
    }
   ],
+  "MARTINÓPOLIS": [
+   {
+    "data": "2026-06-13",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO-ADMINISTRATIVA E DIA DE SANTO ANTONIO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-06-29",
+    "tipo": "sem_expediente",
+    "motivo": "LOUVOR A SÃO PEDRO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-12-02",
+    "tipo": "sem_expediente",
+    "motivo": "SANTA BIBIANA",
+    "fonte": "portal"
+   }
+  ],
   "MARÍLIA": [
    {
     "data": "2026-04-04",
@@ -2269,6 +2248,12 @@
    }
   ],
   "MIRANTE DO PARANAPANEMA": [
+   {
+    "data": "2026-10-01",
+    "tipo": "sem_expediente",
+    "motivo": "SANTA TERESINHA",
+    "fonte": "portal"
+   },
    {
     "data": "2026-11-29",
     "tipo": "sem_expediente",
