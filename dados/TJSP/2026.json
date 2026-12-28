@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-27T11:17:58Z",
+ "gerado_em": "2026-12-28T13:08:28Z",
  "fontes": [
   {
    "id": "portal",
@@ -1338,14 +1338,6 @@
     "fonte": "portal"
    }
   ],
-  "FRANCO DA ROCHA": [
-   {
-    "data": "2026-11-30",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DE SANTO ANDRÉ E ANIVERSÁRIO DO MUNICÍPIO",
-    "fonte": "portal"
-   }
-  ],
   "GARÇA": [
    {
     "data": "2026-05-05",
@@ -1483,42 +1475,8 @@
     "fonte": "portal"
    }
   ],
-  "HORTOLÂNDIA": [
-   {
-    "data": "2026-05-19",
-    "tipo": "sem_expediente",
-    "motivo": "DIA DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
-  "IACANGA": [
-   {
-    "data": "2026-04-15",
-    "tipo": "sem_expediente",
-    "motivo": "ANIVERSÁRIO DA CIDADE",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-06-24",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO SÃO JOÃO BATISTA",
-    "fonte": "portal"
-   }
-  ],
-  "IBATÉ": [
-   {
-    "data": "2026-06-24",
-    "tipo": "sem_expediente",
-    "motivo": "PADROEIRO SÃO JOÃO BATISTA E DIA DE IBATÉ",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-08-15",
-    "tipo": "sem_expediente",
-    "motivo": "NOSSA SENHORA DA ASSUNÇÃO - PADROEIRA",
-    "fonte": "portal"
-   }
-  ],
+  "HORTOLÂNDIA": [],
+  "IBATÉ": [],
   "IBITINGA": [
    {
     "data": "2026-07-04",
@@ -1933,6 +1891,14 @@
     "fonte": "portal"
    }
   ],
+  "JABOTICABAL": [
+   {
+    "data": "2026-07-16",
+    "tipo": "sem_expediente",
+    "motivo": "NOSSA SENHORA DO CARMO - PADROEIRA",
+    "fonte": "portal"
+   }
+  ],
   "JACAREÍ": [],
   "JACUPIRANGA": [
    {
@@ -1965,7 +1931,40 @@
    }
   ],
   "JANDIRA": [],
-  "JARDINÓPOLIS": [],
+  "JARDINÓPOLIS": [
+   {
+    "data": "2026-06-29",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO SÃO PEDRO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-07-27",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO PANTALEÃO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-08-06",
+    "tipo": "sem_expediente",
+    "motivo": "SR. BOM JESUS DA LAPA",
+    "fonte": "portal"
+   }
+  ],
+  "JARINU": [
+   {
+    "data": "2026-04-17",
+    "tipo": "sem_expediente",
+    "motivo": "EMANCIPAÇÃO POLÍTICO ADMINISTRATIVA",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-07-16",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRA DO MUNICÍPIO",
+    "fonte": "portal"
+   }
+  ],
   "JAÚ": [
    {
     "data": "2026-08-15",
@@ -1985,6 +1984,14 @@
     "data": "2026-09-15",
     "tipo": "sem_expediente",
     "motivo": "DIA DA FRATERNIDADE (LEI 3384/2008 E LEI 3385/2008)",
+    "fonte": "portal"
+   }
+  ],
+  "JUNDIAÍ": [
+   {
+    "data": "2026-08-15",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DO PADROEIRO",
     "fonte": "portal"
    }
   ],
@@ -2015,6 +2022,12 @@
     "data": "2026-06-24",
     "tipo": "sem_expediente",
     "motivo": "PADROEIRO DA CIDADE",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-10-10",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DA CIDADE",
     "fonte": "portal"
    }
   ],
