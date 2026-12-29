@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-28T13:08:28Z",
+ "gerado_em": "2026-12-29T12:19:44Z",
  "fontes": [
   {
    "id": "portal",
@@ -373,14 +373,7 @@
     "fonte": "portal"
    }
   ],
-  "AMERICANA": [
-   {
-    "data": "2026-06-13",
-    "tipo": "sem_expediente",
-    "motivo": "SANTO ANTÔNIO",
-    "fonte": "portal"
-   }
-  ],
+  "AMERICANA": [],
   "AMPARO": [
    {
     "data": "2026-04-08",
@@ -1338,6 +1331,14 @@
     "fonte": "portal"
    }
   ],
+  "FRANCO DA ROCHA": [
+   {
+    "data": "2026-11-30",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DE SANTO ANDRÉ E ANIVERSÁRIO DO MUNICÍPIO",
+    "fonte": "portal"
+   }
+  ],
   "GARÇA": [
    {
     "data": "2026-05-05",
@@ -1475,8 +1476,42 @@
     "fonte": "portal"
    }
   ],
-  "HORTOLÂNDIA": [],
-  "IBATÉ": [],
+  "HORTOLÂNDIA": [
+   {
+    "data": "2026-05-19",
+    "tipo": "sem_expediente",
+    "motivo": "DIA DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
+  "IACANGA": [
+   {
+    "data": "2026-04-15",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DA CIDADE",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-06-24",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO SÃO JOÃO BATISTA",
+    "fonte": "portal"
+   }
+  ],
+  "IBATÉ": [
+   {
+    "data": "2026-06-24",
+    "tipo": "sem_expediente",
+    "motivo": "PADROEIRO SÃO JOÃO BATISTA E DIA DE IBATÉ",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-08-15",
+    "tipo": "sem_expediente",
+    "motivo": "NOSSA SENHORA DA ASSUNÇÃO - PADROEIRA",
+    "fonte": "portal"
+   }
+  ],
   "IBITINGA": [
    {
     "data": "2026-07-04",
@@ -3718,14 +3753,7 @@
     "fonte": "portal"
    }
   ],
-  "SÃO PAULO": [
-   {
-    "data": "2026-01-25",
-    "tipo": "sem_expediente",
-    "motivo": "FUNDAÇÃO DA CIDADE DE SÃO PAULO",
-    "fonte": "portal"
-   }
-  ],
+  "SÃO PAULO": [],
   "SÃO PEDRO": [
    {
     "data": "2026-02-22",
