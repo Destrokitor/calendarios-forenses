@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-29T12:19:44Z",
+ "gerado_em": "2026-12-30T11:52:34Z",
  "fontes": [
   {
    "id": "portal",
@@ -373,7 +373,14 @@
     "fonte": "portal"
    }
   ],
-  "AMERICANA": [],
+  "AMERICANA": [
+   {
+    "data": "2026-06-13",
+    "tipo": "sem_expediente",
+    "motivo": "SANTO ANTÔNIO",
+    "fonte": "portal"
+   }
+  ],
   "AMPARO": [
    {
     "data": "2026-04-08",
@@ -2080,20 +2087,6 @@
     "fonte": "portal"
    }
   ],
-  "LENÇÓIS PAULISTA": [
-   {
-    "data": "2026-04-28",
-    "tipo": "sem_expediente",
-    "motivo": "FUNDAÇÃO DA CIDADE E DIA DE SÃO PEDRO CHANEL",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-09-15",
-    "tipo": "sem_expediente",
-    "motivo": "NOSSA SENHORA DA PIEDADE",
-    "fonte": "portal"
-   }
-  ],
   "LIMEIRA": [
    {
     "data": "2026-09-15",
@@ -2146,14 +2139,7 @@
     "fonte": "portal"
    }
   ],
-  "MACATUBA": [
-   {
-    "data": "2026-06-13",
-    "tipo": "sem_expediente",
-    "motivo": "ANIVERSÁRIO DA CIDADE",
-    "fonte": "portal"
-   }
-  ],
+  "MACATUBA": [],
   "MACAUBAL": [
    {
     "data": "2026-05-02",
@@ -3147,20 +3133,6 @@
     "fonte": "portal"
    }
   ],
-  "PRESIDENTE PRUDENTE": [
-   {
-    "data": "2026-01-20",
-    "tipo": "sem_expediente",
-    "motivo": "SÃO SEBASTIÃO",
-    "fonte": "portal"
-   },
-   {
-    "data": "2026-09-14",
-    "tipo": "sem_expediente",
-    "motivo": "FUNDAÇÃO DO MUNICÍPIO",
-    "fonte": "portal"
-   }
-  ],
   "PRESIDENTE VENCESLAU": [
    {
     "data": "2026-05-13",
@@ -3753,7 +3725,14 @@
     "fonte": "portal"
    }
   ],
-  "SÃO PAULO": [],
+  "SÃO PAULO": [
+   {
+    "data": "2026-01-25",
+    "tipo": "sem_expediente",
+    "motivo": "FUNDAÇÃO DA CIDADE DE SÃO PAULO",
+    "fonte": "portal"
+   }
+  ],
   "SÃO PEDRO": [
    {
     "data": "2026-02-22",
