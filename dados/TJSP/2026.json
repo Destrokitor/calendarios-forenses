@@ -1,7 +1,7 @@
 {
  "tribunal": "TJSP",
  "ano": 2026,
- "gerado_em": "2026-12-30T11:52:34Z",
+ "gerado_em": "2026-12-31T12:16:34Z",
  "fontes": [
   {
    "id": "portal",
@@ -2087,6 +2087,20 @@
     "fonte": "portal"
    }
   ],
+  "LENÇÓIS PAULISTA": [
+   {
+    "data": "2026-04-28",
+    "tipo": "sem_expediente",
+    "motivo": "FUNDAÇÃO DA CIDADE E DIA DE SÃO PEDRO CHANEL",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-09-15",
+    "tipo": "sem_expediente",
+    "motivo": "NOSSA SENHORA DA PIEDADE",
+    "fonte": "portal"
+   }
+  ],
   "LIMEIRA": [
    {
     "data": "2026-09-15",
@@ -2139,7 +2153,14 @@
     "fonte": "portal"
    }
   ],
-  "MACATUBA": [],
+  "MACATUBA": [
+   {
+    "data": "2026-06-13",
+    "tipo": "sem_expediente",
+    "motivo": "ANIVERSÁRIO DA CIDADE",
+    "fonte": "portal"
+   }
+  ],
   "MACAUBAL": [
    {
     "data": "2026-05-02",
@@ -3133,6 +3154,20 @@
     "fonte": "portal"
    }
   ],
+  "PRESIDENTE PRUDENTE": [
+   {
+    "data": "2026-01-20",
+    "tipo": "sem_expediente",
+    "motivo": "SÃO SEBASTIÃO",
+    "fonte": "portal"
+   },
+   {
+    "data": "2026-09-14",
+    "tipo": "sem_expediente",
+    "motivo": "FUNDAÇÃO DO MUNICÍPIO",
+    "fonte": "portal"
+   }
+  ],
   "PRESIDENTE VENCESLAU": [
    {
     "data": "2026-05-13",
@@ -3515,12 +3550,6 @@
     "tipo": "sem_expediente",
     "motivo": "DIA DO EVANGÉLICO (LEI 1265/2009)",
     "fonte": "portal"
-   },
-   {
-    "data": "2026-09-15",
-    "tipo": "sem_expediente",
-    "motivo": "NOSSA SENHORA DAS DORES",
-    "fonte": "portal"
    }
   ],
   "SERTÃOZINHO": [
@@ -3734,12 +3763,6 @@
    }
   ],
   "SÃO PEDRO": [
-   {
-    "data": "2026-02-22",
-    "tipo": "sem_expediente",
-    "motivo": "ELEVAÇÃO DA VILA DE SÃO PEDRO À CATEGORIA DE MUNICÍPIO",
-    "fonte": "portal"
-   },
    {
     "data": "2026-06-29",
     "tipo": "sem_expediente",
