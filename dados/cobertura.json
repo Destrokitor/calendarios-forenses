@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T12:05:03Z",
+ "gerado_em": "2027-01-02T11:03:01Z",
  "tribunais": {
   "STF": {
    "nome": "Supremo Tribunal Federal",
@@ -14,12 +14,12 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:03Z",
+     "ultima_tentativa": "2027-01-02T11:03:01Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:03Z",
+     "ultima_tentativa": "2027-01-02T11:03:01Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -40,12 +40,12 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:03Z",
+     "ultima_tentativa": "2027-01-02T11:03:01Z",
      "erro": null,
      "nao_publicado": true
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:04Z",
+     "ultima_tentativa": "2027-01-02T11:03:02Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -82,12 +82,12 @@
      "locais": 22
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -108,12 +108,12 @@
      "locais": 0
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -150,12 +150,12 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -176,12 +176,12 @@
      "locais": 0
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -202,12 +202,12 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:06Z",
+     "ultima_tentativa": "2027-01-02T11:03:04Z",
      "nao_publicado": true,
      "erro": "ValueError: data âncora ausente: 2026-01-01 (Confraternização Universal); data âncora ausente: 2026-02-16 (Carnaval (feriado forense)); data âncora ausente: 2026-02-17 (Carnaval (feriado forense)); data âncora ausente: 2026-02-18 (Quarta-feira de Cinzas (feriado forense)); data âncora ausente: 2026-04-20 (Ponto facultativo (Portaria Conjunta 105/2025)) (+10)"
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:08Z",
+     "ultima_tentativa": "2027-01-02T11:03:06Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -236,12 +236,12 @@
      "locais": 4
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -262,12 +262,12 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -288,12 +288,12 @@
      "locais": 79
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -322,12 +322,12 @@
      "locais": 298
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -364,12 +364,12 @@
      "locais": 162
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -390,12 +390,12 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -456,12 +456,12 @@
      "locais": 9
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -482,12 +482,12 @@
      "locais": 110
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -508,11 +508,11 @@
      "locais": 320
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:05:10Z",
+     "ultima_tentativa": "2027-01-02T11:03:08Z",
      "erro": "ValueError: poucos dias gerais (35 < 40); data âncora ausente: 2026-02-16 (Carnaval); data âncora ausente: 2026-02-17 (Carnaval); data âncora ausente: 2026-04-02 (Endoenças); data âncora ausente: 2026-04-03 (Sexta-feira da Paixão) (+3)"
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:31Z",
+     "ultima_tentativa": "2027-01-02T11:24:32Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -533,12 +533,12 @@
      "locais": 51
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:33Z",
+     "ultima_tentativa": "2027-01-02T11:24:34Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:33Z",
+     "ultima_tentativa": "2027-01-02T11:24:34Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -559,12 +559,12 @@
      "locais": 1
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:33Z",
+     "ultima_tentativa": "2027-01-02T11:24:34Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:33Z",
+     "ultima_tentativa": "2027-01-02T11:24:34Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -655,12 +655,12 @@
      "erro": "ErroDeFonte: evento não reconhecido na agenda do TRT2: 'Unidade Administrativa III'"
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:33Z",
+     "ultima_tentativa": "2027-01-02T11:24:34Z",
      "nao_publicado": true,
      "erro": "ErroDeFonte: evento não reconhecido na agenda do TRT2: 'Varas do Trabalho e demais unidades judiciárias do Fórum Trabalhista Ruy Barbosa'"
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:37Z",
+     "ultima_tentativa": "2027-01-02T11:24:39Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -677,12 +677,12 @@
      "erro": "ErroDeFonte: robots.txt não permite baixar https://portal.trt3.jus.br/internet/institucional/calendario/calendario-2026"
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:39Z",
+     "ultima_tentativa": "2027-01-02T11:24:41Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:39Z",
+     "ultima_tentativa": "2027-01-02T11:24:41Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -743,12 +743,12 @@
      "locais": 73
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:39Z",
+     "ultima_tentativa": "2027-01-02T11:24:41Z",
      "nao_publicado": true,
      "erro": "ErroDeFonte: não consegui baixar https://www.trt9.jus.br/institucional/calendario.xhtml: HTTP Error 403: Forbidden"
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:39Z",
+     "ultima_tentativa": "2027-01-02T11:24:41Z",
      "erro": "ErroDeFonte: não consegui baixar https://www.trt9.jus.br/institucional/calendario.xhtml: HTTP Error 403: Forbidden"
     }
    },
@@ -776,12 +776,12 @@
      "locais": 0
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:41Z",
+     "ultima_tentativa": "2027-01-02T11:24:43Z",
      "nao_publicado": true,
      "erro": "ValueError: poucos dias gerais (14 < 17); data âncora ausente: 2026-01-07 (Suspensão dos prazos, audiências e sessões (início)); data âncora ausente: 2026-01-20 (Suspensão dos prazos, audiências e sessões (fim)); data âncora ausente: 2026-04-20 (Suspensão do expediente RA nº 322/2025); data âncora ausente: 2026-06-05 (Suspensão do expediente RA nº 322/2025) (+1)"
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:45Z",
+     "ultima_tentativa": "2027-01-02T11:24:48Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -802,12 +802,12 @@
      "locais": 31
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:47Z",
+     "ultima_tentativa": "2027-01-02T11:24:50Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:49Z",
+     "ultima_tentativa": "2027-01-02T11:24:53Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -870,12 +870,12 @@
      "locais": 0
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:51Z",
+     "ultima_tentativa": "2027-01-02T11:24:55Z",
      "nao_publicado": true,
      "erro": null
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:51Z",
+     "ultima_tentativa": "2027-01-02T11:24:55Z",
      "nao_publicado": true,
      "erro": null
     }
@@ -928,12 +928,12 @@
      "locais": 22
     },
     "2027": {
-     "ultima_tentativa": "2027-01-01T12:26:51Z",
+     "ultima_tentativa": "2027-01-02T11:24:55Z",
      "nao_publicado": true,
      "erro": "ValueError: data âncora ausente: 2026-02-16 (Carnaval (Nacional)); data âncora ausente: 2026-02-17 (Carnaval (Nacional)); data âncora ausente: 2026-02-18 (Suspensão expediente até as 13h (RA 92/2025), parcial); data âncora ausente: 2026-06-24 (Expediente das 8h às 15h (RA 79/2026), parcial); data âncora ausente: 2026-06-29 (Expediente das 7h às 11h (RA 81/2026), parcial)"
     },
     "2028": {
-     "ultima_tentativa": "2027-01-01T12:26:54Z",
+     "ultima_tentativa": "2027-01-02T11:24:58Z",
      "nao_publicado": true,
      "erro": null
     }
